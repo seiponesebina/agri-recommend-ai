@@ -1,0 +1,14 @@
+{
+    "selected_model": "Random Forest",
+    "best_cross_validated_model": "Random Forest",
+    "best_cv_accuracy_mean": 0.9959090909090909,
+    "best_cv_accuracy_std": 0.0026504326794751366,
+    "best_cv_macro_f1_mean": 0.9959014028333669,
+    "best_cv_macro_f1_std": 0.002655902962260625,
+    "train_accuracy": 1.0,
+    "test_accuracy": 0.9954545454545455,
+    "train_macro_f1": 1.0,
+    "test_macro_f1": 0.9954517027687758,
+    "number_of_features": 7,
+    "number_of_classes": 22
+}
